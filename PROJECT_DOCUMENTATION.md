@@ -305,17 +305,17 @@ ecommerce_sales_analytics_project/
 │   └── 02_analysis_queries.sql
 │
 ├── python/
-│   ├── analysis.py
+│   ├
 │   ├── requirements.txt
 │   └── Ecommerce_Sales_Analysis.ipynb
 │
 ├── powerbi/
-│   ├── Ecommerce_Sales_Analysis.pbix
+│   ├── Ecommerce_Sales_Analysis.pbix/Dashboards
 │   └── DAX_Measures_and_Model.txt
 │
 ├── docs/
 │   ├── PROJECT_DOCUMENTATION.md
-│   └── DATA_DICTIONARY.md
+│   
 │
 └── README.md
 ```
